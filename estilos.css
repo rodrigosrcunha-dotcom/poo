@@ -1,0 +1,11 @@
+:root { --primary: #4a90e2; --danger: #e74c3c; }
+body { font-family: 'Segoe UI', sans-serif; background: #f0f2f5; padding: 40px; }
+.container { max-width: 600px; margin: auto; background: white; padding: 20px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); }
+h1 { text-align: center; color: #333; }
+form { display: grid; gap: 10px; margin-bottom: 25px; }
+input { padding: 12px; border: 1px solid #ddd; border-radius: 6px; }
+button { padding: 12px; cursor: pointer; border: none; border-radius: 6px; font-weight: bold; }
+#btnSubmit { background: var(--primary); color: white; }
+.stats { font-size: 0.9em; color: #666; margin-bottom: 10px; text-align: right; }
+li { display: flex; justify-content: space-between; align-items: center; padding: 15px; border-bottom: 1px solid #eee; }
+.delete-btn { background: var(--danger); color: white; padding: 5px 12px; }
